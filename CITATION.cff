@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "comp-analysis"
+abstract: "Evaluation texts, ratings and robustness data for a comprehensive analysis of large language models as automatic dialogue evaluators."
+version: 1.0.0
+authors:
+  - family-names: "Zhang"
+    given-names: "Chen"
+    orcid: "https://orcid.org/0000-0002-2406-8734"
+  - family-names: "D'Haro"
+    given-names: "Luis Fernando"
+    orcid: "https://orcid.org/0000-0002-3411-7384"
+  - family-names: "Chen"
+    given-names: "Yiming"
+  - family-names: "Zhang"
+    given-names: "Malu"
+  - family-names: "Li"
+    given-names: "Haizhou"
+    orcid: "https://orcid.org/0000-0001-9158-9401"
+license: GPL-3.0-only
+repository-code: "https://github.com/e0397123/comp-analysis"
+preferred-citation:
+  type: conference-paper
+  title: "A Comprehensive Analysis of the Effectiveness of Large Language Models as Automatic Dialogue Evaluators"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Chen"
+      orcid: "https://orcid.org/0000-0002-2406-8734"
+    - family-names: "D'Haro"
+      given-names: "Luis Fernando"
+      orcid: "https://orcid.org/0000-0002-3411-7384"
+    - family-names: "Chen"
+      given-names: "Yiming"
+    - family-names: "Zhang"
+      given-names: "Malu"
+    - family-names: "Li"
+      given-names: "Haizhou"
+      orcid: "https://orcid.org/0000-0001-9158-9401"
+  doi: "10.1609/aaai.v38i17.29923"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI Conference on Artificial Intelligence"
+  volume: 38
+  issue: 17
+  start: 19515
+  end: 19524
+  year: 2024
