@@ -1,4 +1,6 @@
 # Comp-Analysis
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25634850.svg)](https://doi.org/10.5281/zenodo.25634850)
 Repository for AAAI-2024 Paper - A Comprehensive Analysis of the Effectiveness of Large Language Models as Automatic Dialogue Evaluators
 
 ## Changelog
